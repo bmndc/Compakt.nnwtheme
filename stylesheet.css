@@ -107,7 +107,10 @@ article main > img + img {
 	margin-bottom: 16px;
 }
 
-figcaption {
+figcaption,
+.shortcode-media small:is(.media-caption, .media-photo-credit),
+p > :is(img, .iframeWrap, .rm-shortcode) ~ small {
+	display: block;
 	margin-top: 6px;
 	font-size: .875em;
 	line-height: 1.4;
@@ -115,8 +118,19 @@ figcaption {
 	color: var(--secondary-color);
 }
 
-figcaption::before {
+.shortcode-media .media-caption + small.media-photo-credit {
+	font-style: italic;
+	margin-top: revert;
+}
+
+figcaption::before,
+.shortcode-media small.media-caption::before,
+p > :is(img, .iframeWrap, .rm-shortcode) + small:first-of-type:before {
 	content: "↳ ";
+}
+
+figcaption > p:first-child {
+	display: inline;
 }
 
 ol,
@@ -158,9 +172,6 @@ pre {
 	overflow-x: auto;
 	max-width: 100%;
 	background-color: black;
-}
-
-pre > code {
 	color: white;
 }
 
@@ -211,6 +222,10 @@ hr {
 .newsfoot-footnote-popover .footnote-return,
 .newsfoot-footnote-popover a[href*="#fn"] {
 	display: none;
+}
+
+.shortcode-media-youtube .rm-shortcode {
+	padding-top: revert !important;
 }
 
 /* iOS specific */
