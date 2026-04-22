@@ -1,6 +1,6 @@
 Compakt is a theme for the RSS aggregator and reader program NetNewsWire, heavily inspired by [Judah's system-ui and Manu themes]. In this theme, the article title, metadata and content are designed to create an information-dense yet professional feel &mdash; hence the name Compakt.
 
-Compatible with iOS/iPadOS 11, macOS 10.13 and later; tested on NetNewsWire 6.2.
+Compatible with iOS/iPadOS 10, macOS 10.12 and later (dark article view requires iOS/iPadOS 13, macOS 10.14 and later); tested on NetNewsWire 6.2.
 
 ![NetNewsWire window with the article list and article content, splitting into top half for light mode and bottom half for dark mode](screenshot.png)
 

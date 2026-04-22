@@ -108,8 +108,11 @@ article main > img + img {
 }
 
 figcaption,
-.shortcode-media small:is(.media-caption, .media-photo-credit),
-p > :is(img, .iframeWrap, .rm-shortcode) ~ small {
+.shortcode-media small.media-caption,
+.shortcode-media small.media-photo-credit,
+p > img ~ small,
+p > .iframeWrap ~ small,
+p > .rm-shortcode ~ small {
 	display: block;
 	margin-top: 6px;
 	font-size: .875em;
@@ -125,7 +128,9 @@ p > :is(img, .iframeWrap, .rm-shortcode) ~ small {
 
 figcaption::before,
 .shortcode-media small.media-caption::before,
-p > :is(img, .iframeWrap, .rm-shortcode) + small:first-of-type:before {
+p > img + small:first-of-type::before,
+p > .iframeWrap + small:first-of-type::before,
+p > .rm-shortcode + small:first-of-type::before {
 	content: "↳ ";
 }
 
