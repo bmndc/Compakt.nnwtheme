@@ -190,13 +190,17 @@ pre {
 	border-radius: 4px;
 }
 
-.iframeWrap {
+/* Maintain a 16:9 aspect ratio for embedded content, mostly YouTube videos. */
+.iframeWrap,
+.shortcode-media-youtube .rm-shortcode {
 	position: relative;
+	padding-top: initial !important;
 	padding-bottom: 56.25%;
 	height: 0;
 }
 
-.iframeWrap iframe {
+.iframeWrap iframe,
+.shortcode-media-youtube .rm-shortcode iframe {
 	position: absolute;
 	top: 0;
 	left: 0;
@@ -210,6 +214,10 @@ pre {
 
 hr {
 	color: var(--secondary-color);
+}
+
+br + br {
+	display: none;
 }
 
 .newsfoot-footnote-container {
@@ -227,10 +235,6 @@ hr {
 .newsfoot-footnote-popover .footnote-return,
 .newsfoot-footnote-popover a[href*="#fn"] {
 	display: none;
-}
-
-.shortcode-media-youtube .rm-shortcode {
-	padding-top: revert !important;
 }
 
 /* iOS specific */
